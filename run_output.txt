@@ -1,0 +1,82 @@
+﻿Launching lib\main.dart on Windows in debug mode...
+Building Windows application...                                 
+D:\flutter\bin\flutter
+.bat : CMake 
+Deprecation Warning 
+at D:/Money Machine AI
+/build/windows/x64/ext
+racted/firebase_cpp_sd
+k_windows/CMakeLists.t
+xt:17 (cmake_minimum_r
+equired):
+At line:1 char:1
++ D:\flutter\bin\flutt
+er.bat run -d windows 
+2>&1 | Out-File 
+-FilePath " ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (CMake Depr   
+ ecati...imum_requ    
+ired)::String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  Compatibility with 
+CMake < 3.10 will be 
+removed from a future 
+version of
+  CMake.
+
+  Update the VERSION 
+argument <min> value. 
+ Or, use the 
+<min>...<max> syntax
+  to tell CMake that 
+the project requires 
+at least <min> but 
+has been updated
+  to work with 
+policies introduced 
+by <max> or earlier.
+
+
+lib/services/indicator
+s/swing.dart(6,23): 
+error G297C951C: 
+Can't find '}' to 
+match '{'. [D:\Money 
+Machine AI\build\windo
+ws\x64\flutter\flutter
+_assemble.vcxproj]
+C:\Program Files 
+(x86)\Microsoft 
+Visual Studio\2022\Bui
+ldTools\MSBuild\Micros
+oft\VC\v170\Microsoft.
+CppCommon.targets(254,
+5): error MSB8066: 
+Custom build for 
+'D:\Money Machine AI\b
+uild\windows\x64\CMake
+Files\0a7c71af5d5a7ca0
+ac0b72a65e137d7e\flutt
+er_windows.dll.rule;D:
+\Money Machine AI\buil
+d\windows\x64\CMakeFil
+es\529c66c64f0675d25a0
+479486fcf463b\flutter_
+assemble.rule' exited 
+with code 1. 
+[D:\Money Machine AI\b
+uild\windows\x64\flutt
+er\flutter_assemble.vc
+xproj]
+Building Windows application...                                    15.6s
+Error: Build process 
+failed.

@@ -1,0 +1,93 @@
+Analyzing Money Machine AI...                                   
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\config\theme.dart:126:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\config\theme.dart:195:40 - deprecated_member_use
+   info - The parameter name 'sum' matches a visible type name - lib\providers\portfolio_provider.dart:20:25 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\providers\portfolio_provider.dart:23:25 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\providers\stocks_watchlist_provider.dart:32:33 - avoid_types_as_parameter_names
+  error - The method 'startAdvanceDeclineRefresh' isn't defined for the type 'MarketProvider' - lib\screens\advance_decline\advance_decline_screen.dart:19:38 - undefined_method
+  error - The getter 'advanceDecline' isn't defined for the type 'MarketProvider' - lib\screens\advance_decline\advance_decline_screen.dart:26:25 - undefined_getter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\advance_decline\advance_decline_screen.dart:262:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\login_screen.dart:108:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\login_screen.dart:157:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:476:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:522:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:523:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:531:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:630:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:635:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:699:50 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\dashboard\dashboard_screen.dart:703:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:794:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:806:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:809:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:852:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:889:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\dashboard\dashboard_screen.dart:954:44 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\screens\options\nifty_options_screen.dart:155:22 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\screens\options\nifty_options_screen.dart:442:27 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\portfolio\portfolio_screen.dart:251:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\settings\zerodha_settings_screen.dart:151:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\settings\zerodha_settings_screen.dart:156:42 - deprecated_member_use
+warning - The value of the field '_indexQuoteSymbol' isn't used - lib\screens\signals\index_signals_screen.dart:30:36 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:232:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:262:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:264:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:292:27 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:333:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\index_signals_screen.dart:349:31 - deprecated_member_use
+warning - Unused import: '../../models/ohlc_data.dart' - lib\screens\signals\signal_summary_screen.dart:5:8 - unused_import
+warning - The value of the field '_engine' isn't used - lib\screens\signals\signal_summary_screen.dart:23:24 - unused_field
+   info - Use 'const' with the constructor to improve performance - lib\screens\signals\signal_summary_screen.dart:241:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\signals\signal_summary_screen.dart:242:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\signals\signal_summary_screen.dart:247:25 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\signal_summary_screen.dart:263:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\signal_summary_screen.dart:372:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\signal_summary_screen.dart:374:84 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\signal_summary_screen.dart:432:22 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:275:64 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:342:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:367:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:369:86 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:431:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:433:70 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:444:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\signals\today_signals_screen.dart:444:74 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:83:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:114:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:125:40 - deprecated_member_use
+warning - The value of the local variable 'decision' isn't used - lib\screens\stock_detail\stock_detail_screen.dart:189:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stock_detail\stock_detail_screen.dart:203:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stock_detail\stock_detail_screen.dart:244:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stock_detail\stock_detail_screen.dart:282:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stock_detail\stock_detail_screen.dart:314:55 - deprecated_member_use
+   info - The private field _sortColumn could be 'final' - lib\screens\stocks\stock_list_screen.dart:19:10 - prefer_final_fields
+   info - The private field _sortAscending could be 'final' - lib\screens\stocks\stock_list_screen.dart:20:8 - prefer_final_fields
+  error - The getter 'stocks' isn't defined for the type 'MarketProvider' - lib\screens\stocks\stock_list_screen.dart:30:33 - undefined_getter
+  error - The getter 'selectedIndex' isn't defined for the type 'MarketProvider' - lib\screens\stocks\stock_list_screen.dart:99:48 - undefined_getter
+  error - The getter 'selectedIndex' isn't defined for the type 'MarketProvider' - lib\screens\stocks\stock_list_screen.dart:130:37 - undefined_getter
+  error - The method 'setSelectedIndex' isn't defined for the type 'MarketProvider' - lib\screens\stocks\stock_list_screen.dart:139:47 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stock_list_screen.dart:186:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stock_list_screen.dart:197:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:105:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:106:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:255:49 - deprecated_member_use
+warning - The declaration '_plColor' isn't referenced - lib\screens\stocks\stocks_dashboard_screen.dart:427:9 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:527:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:667:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\stocks\stocks_dashboard_screen.dart:742:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\watchlist\watchlist_screen.dart:444:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\watchlist\watchlist_screen.dart:512:82 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\watchlist\watchlist_screen.dart:546:61 - deprecated_member_use
+   info - Use 'const' for final variables initialized to a constant value - lib\services\local_db_service.dart:296:5 - prefer_const_declarations
+
+D:\flutter\bin\flutter.bat : 80 issues found. (ran in 3.3s)
+At line:1 char:1
++ D:\flutter\bin\flutter.bat analyze 2>&1 | Out-String | 
+Set-Content -P ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (80 issues foun 
+   d. (ran in 3.3s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

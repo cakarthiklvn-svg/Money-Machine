@@ -1,0 +1,20 @@
+﻿Tables: [('instruments',), ('ohlc',), ('ohlc_index_nifty50',)]
+
+=== Table: instruments ===
+Columns: [(0, 'instrument_token', 'INTEGER', 0, None, 1), (1, 'tradingsymbol', 'TEXT', 0, None, 0), (2, 'name', 'TEXT', 0, None, 0), (3, 'exchange', 'TEXT', 0, None, 0), (4, 'weight', 'REAL', 0, None, 0)]
+Row count: 1000
+Sample rows: [(1025, '21STCENMGM', '21ST CENTURY MGMT SERVICE', 'NSE', None), (1793, 'AARTIIND', 'AARTI INDUSTRIES', 'NSE', None), (3329, 'ABB', 'ABB INDIA', 'NSE', None)]
+
+=== Table: ohlc ===
+Columns: [(0, 'instrument_token', 'INTEGER', 0, None, 1), (1, 'date', 'TEXT', 0, None, 2), (2, 'open', 'REAL', 0, None, 0), (3, 'high', 'REAL', 0, None, 0), (4, 'low', 'REAL', 0, None, 0), (5, 'close', 'REAL', 0, None, 0), (6, 'volume', 'REAL', 0, None, 0)]
+Row count: 1999942
+Sample rows: [(1025, '2018-01-11', 30.9, 30.9, 30.9, 30.9, 157.0), (1025, '2018-01-12', 31.55, 31.55, 31.55, 31.55, 360.0), (1025, '2018-01-15', 32.2, 32.2, 32.2, 32.2, 795.0)]
+
+=== Table: ohlc_index_nifty50 ===
+Columns: [(0, 'date', 'TIMESTAMP', 0, None, 0), (1, 'open', 'REAL', 0, None, 0), (2, 'high', 'REAL', 0, None, 0), (3, 'low', 'REAL', 0, None, 0), (4, 'close', 'REAL', 0, None, 0), (5, 'volume', 'INTEGER', 0, None, 0)]
+Row count: 1494
+Sample rows: [('2020-01-01 00:00:00', 12202.15, 12222.2, 12165.3, 12182.5, 0), ('2020-01-02 00:00:00', 12198.55, 12289.9, 12195.25, 12282.2, 0), ('2020-01-03 00:00:00', 12261.1, 12265.6, 12191.35, 12226.65, 0)]
+
+Date range in ohlc: ('2015-11-23', '2025-11-20')
+
+Date range in ohlc_index_nifty50: ('2020-01-01 00:00:00', '2026-01-05 00:00:00')

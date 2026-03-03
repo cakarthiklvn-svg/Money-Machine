@@ -1,0 +1,10 @@
+{
+    "name": "nse-proxy",
+    "version": "1.0.0",
+    "description": "Local proxy for NSE India APIs — bypasses CORS for Flutter web",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {}
+}

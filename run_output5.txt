@@ -1,0 +1,72 @@
+﻿Launching lib\main.dart on Windows in debug mode...
+Building Windows application...                                 
+D:\flutter\bin\flutter.bat
+ : CMake Deprecation 
+Warning at D:/Money 
+Machine AI/build/windows/x
+64/extracted/firebase_cpp_
+sdk_windows/CMakeLists.txt
+:17 
+(cmake_minimum_required):
+At line:1 char:1
++ D:\flutter\bin\flutter.b
+at run -d windows 2>&1 | 
+Out-File -FilePath r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpeci    fied: 
+(CMake Depr    
+ecati...imum_requ    
+ired)::String) []    , 
+RemoteException
+    + FullyQualifiedE    
+rrorId : NativeCo    
+mmandError
+ 
+  Compatibility with 
+CMake < 3.10 will be 
+removed from a future 
+version of
+  CMake.
+
+  Update the VERSION 
+argument <min> value.  
+Or, use the <min>...<max> 
+syntax
+  to tell CMake that the 
+project requires at least 
+<min> but has been updated
+  to work with policies 
+introduced by <max> or 
+earlier.
+
+
+Building Windows application...                                    13.6s
+ÔêÜ Built build\windows\x64\runner\Debug\money_machine_ai.exe
+Syncing files to device Windows...                                  75ms
+
+Flutter run key commands.
+r Hot reload. 
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Windows is available at: http://127.0.0.1:62559/Not1a50-f6w=/
+The Flutter DevTools debugger and profiler on Windows is available at: http://127.0.0.1:62559/Not1a50-f6w=/devtools/?uri=ws://127.0.0.1:62559/Not1a50-f6w=/ws
+[ERROR:flutter/shell/common/shell.cc(1183)] The 'firebase_auth_plugin/auth-state/[DEFAULT]' channel sent a message from native to Flutter on a non-platform thread. Platform channel messages must be sent on the platform thread. Failure to do so may result in data loss or crashes, and must be fixed in the plugin or application code creating that channel.
+See https://docs.flutter.dev/platform-integration/platform-channels#channels-and-platform-threading for more information.
+[ERROR:flutter/shell/common/shell.cc(1183)] The 'firebase_auth_plugin/id-token/[DEFAULT]' channel sent a message from native to Flutter on a non-platform thread. Platform channel messages must be sent on the platform thread. Failure to do so may result in data loss or crashes, and must be fixed in the plugin or application code creating that channel.
+See https://docs.flutter.dev/platform-integration/platform-channels#channels-and-platform-threading for more information.
+[ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: setState() called after dispose(): _SignalSummaryScreenState#d7b3c(lifecycle state: defunct, not mounted)
+This error happens if you call setState() on a State object for a widget that no longer appears in the widget tree (e.g., whose parent widget no longer includes the widget in its build). This error can occur when code calls setState() from a timer or an animation callback.
+The preferred solution is to cancel the timer or stop listening to the animation in the dispose() callback. Another solution is to check the "mounted" property of this object before calling setState() to ensure the object is still in the tree.
+This error might indicate a memory leak if setState() is being called because another object is retaining a reference to this State object after it has been removed from the tree. To avoid memory leaks, consider breaking the reference to this object during dispose().
+#0      State.setState.<anonymous closure> (package:flutter/src/widgets/framework.dart:1163:9)
+#1      State.setState (package:flutter/src/widgets/framework.dart:1198:6)
+#2      _SignalSummaryScreenState._generateSignals (package:money_machine_ai/screens/signals/signal_summary_screen.dart:75:5)
+<asynchronous suspension>
+
+Lost connection to device.

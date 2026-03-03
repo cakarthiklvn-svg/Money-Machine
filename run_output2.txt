@@ -1,0 +1,26 @@
+﻿Launching lib\main.dart on Windows in debug mode...
+D:\flutter\bin\flutter
+.bat : Error: Unable 
+to find suitable 
+Visual Studio 
+toolchain. Please run 
+`flutter doctor` for 
+more details.
+At line:1 char:1
++ D:\flutter\bin\flutt
+er.bat run -d windows 
+2>&1 | Out-File 
+-FilePath r ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Error: Una   
+ ble t...r more de    
+tails.:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 

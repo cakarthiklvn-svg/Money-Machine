@@ -1,0 +1,42 @@
+﻿[!] Flutter (Channel stable, 3.41.2, on Microsoft Windows [Version 10.0.26200.7840], locale en-IN) [409ms]
+    ÔÇó Flutter version 3.41.2 on channel stable at D:\flutter
+    ! The flutter binary is not on your path. Consider adding D:\flutter\bin to your path.
+    ! The dart binary is not on your path. Consider adding D:\flutter\bin to your path.
+    ÔÇó Upstream repository https://github.com/flutter/flutter.git
+    ÔÇó Framework revision 90673a4eef (5 days ago), 2026-02-18 13:54:59 -0800
+    ÔÇó Engine revision 6c0baaebf7
+    ÔÇó Dart version 3.11.0
+    ÔÇó DevTools version 2.54.1
+    ÔÇó Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+    ÔÇó If those were intentional, you can disregard the above warnings; however it is recommended to use "git" directly to perform update checks and upgrades.
+
+[ÔêÜ] Windows Version (11 Pro 64-bit, 25H2, 2009) [884ms]
+
+[X] Android toolchain - develop for Android devices [230ms]
+    X Unable to locate Android SDK.
+      Install Android Studio from: https://developer.android.com/studio/index.html
+      On first launch it will assist you in installing the Android SDK components.
+      (or visit https://flutter.dev/to/windows-android-setup for detailed instructions).
+      If the Android SDK has been installed to a custom location, please use
+      `flutter config --android-sdk` to update to that location.
+
+
+[ÔêÜ] Chrome - develop for the web [208ms]
+    ÔÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[!] Visual Studio - develop Windows apps (Visual Studio Build Tools 2022 17.14.27 (February 2026)) [207ms]
+    ÔÇó Visual Studio at C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools
+    ÔÇó Visual Studio Build Tools 2022 version 17.14.37012.4
+    ÔÇó Windows 10 SDK version 10.0.26100.0
+    X The current Visual Studio installation is incomplete.
+      Please use Visual Studio Installer to complete the installation or reinstall Visual Studio.
+
+[ÔêÜ] Connected device (3 available) [113ms]
+    ÔÇó Windows (desktop) ÔÇó windows ÔÇó windows-x64    ÔÇó Microsoft Windows [Version 10.0.26200.7840]
+    ÔÇó Chrome (web)      ÔÇó chrome  ÔÇó web-javascript ÔÇó Google Chrome 145.0.7632.77
+    ÔÇó Edge (web)        ÔÇó edge    ÔÇó web-javascript ÔÇó Microsoft Edge 145.0.3800.65
+
+[ÔêÜ] Network resources [492ms]
+    ÔÇó All expected network resources are available.
+
+! Doctor found issues in 3 categories.

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1557562180",
+    "project_id": "money-michine",
+    "storage_bucket": "money-michine.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1557562180:android:084c688c863ac08fd48d11",
+        "android_client_info": {
+          "package_name": "com.moneymachineai.money_machine_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1557562180-tvek3r770apfoorqtbe7ao1lbsoib3re.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgVN7jIme7ajsXAZrchgl_iEZA0iDmOJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1557562180-tvek3r770apfoorqtbe7ao1lbsoib3re.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

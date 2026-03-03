@@ -1,0 +1,67 @@
+﻿Resolving dependencies...
+Downloading packages...
+  _flutterfire_internals 1.3.59 (1.3.66 available)
+  cloud_firestore 5.6.12 (6.1.2 available)
+  cloud_firestore_platform_interface 6.6.12 (7.0.6 available)
+  cloud_firestore_web 4.4.12 (5.1.2 available)
+  firebase_auth 5.7.0 (6.1.4 available)
+  firebase_auth_platform_interface 7.7.3 (8.1.6 available)
+  firebase_auth_web 5.15.3 (6.1.2 available)
+  firebase_core 3.15.2 (4.4.0 available)
+  firebase_core_web 2.24.1 (3.4.0 available)
+  fl_chart 0.70.2 (1.1.1 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.9 available)
+  google_sign_in_ios 5.9.0 (6.3.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.2 available)
+  lints 5.1.1 (6.1.0 available)
+  meta 1.17.0 (1.18.1 available)
+  path 1.9.1 (from transitive dependency to direct dependency)
++ sqflite_common 2.5.6
++ sqflite_common_ffi 2.4.0+2
++ sqlite3 3.1.6
++ sqlite3_flutter_libs 0.5.41 (0.6.0+eol available)
++ synchronized 3.4.0
++ url_launcher 6.3.2
++ url_launcher_android 6.3.28
++ url_launcher_ios 6.4.1
++ url_launcher_linux 3.2.2
++ url_launcher_macos 3.2.5
++ url_launcher_platform_interface 2.3.2
++ url_launcher_web 2.4.2
++ url_launcher_windows 3.1.5
+Changed 14 dependencies!
+20 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+D:\flutter\bin\flutter
+.bat : Building with 
+plugins requires 
+symlink support.
+At line:1 char:1
++ D:\flutter\bin\flutt
+er.bat pub get 2>&1 | 
+Out-File -FilePath 
+pub_get_ ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Building w   
+ ith p...ymlink su    
+pport.:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+Please enable 
+Developer Mode in 
+your system settings. 
+Run
+  start 
+ms-settings:developers
+to open settings.
